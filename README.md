@@ -16,7 +16,7 @@
 - ☁️ Cloud Native — AWS, GCP, Oracle Cloud
 - ♟️ Chess strategist | Open Source contributor | Polyglot (English, Hindi, Marathi, learning Japanese)
 - 🏆 **60+ Professional Certifications** in AI/ML, Cloud & Development
-- 📫 Reach me at **phusepruthvi@gmail.com** | **+91 8805765930**
+- 📫 Reach me at **phusepruthvi@gmail.com**
 
 ---
 
