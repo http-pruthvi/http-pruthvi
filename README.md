@@ -2,7 +2,7 @@
 
 **Computer Engineering Student · Full-Stack & Mobile Developer · Systems Programming**
 
-B.Tech Computer Engineering (2023–2027) at North Maharashtra Knowledge City, Jalgaon. I build operating system kernels in C and assembly, a game engine in Rust, and full-stack and mobile applications, with a strong interest in AI/ML, LLMs and RAG.
+B.Tech Computer Engineering (2023–2027) at North Maharashtra Knowledge City, Jalgaon. I build an operating system kernel in C and assembly, a game engine in Rust, and full-stack and mobile applications, with a strong interest in AI/ML, LLMs and RAG.
 
 [Portfolio](https://pruthvi-portfolio-2025.vercel.app/) · [Email](mailto:phusepruthvi@gmail.com)
 
@@ -10,7 +10,7 @@ B.Tech Computer Engineering (2023–2027) at North Maharashtra Knowledge City, J
 
 ## Experience
 
-**Flutter Developer Intern, UNIKODEX** (started Jul 2025, completed)
+**Flutter Developer Intern, UNIKODEX** (Jul 2025 – Jul 2026)
 
 - Built cross-platform mobile apps
 - Developed responsive UI components
@@ -21,7 +21,6 @@ B.Tech Computer Engineering (2023–2027) at North Maharashtra Knowledge City, J
 | Project | Description | Technologies |
 |---------|-------------|--------------|
 | **[Friday OS](https://github.com/http-pruthvi/Friday.os)** | 64-bit x86_64 kernel with a mouse-driven desktop, booted by Limine over UEFI. Runs in QEMU. | C, NASM, UEFI |
-| **[MyOS – Final Year Project](https://github.com/http-pruthvi/O.S)** | 32-bit x86 protected-mode hobby OS written from scratch, booted by GRUB. | C, NASM, Multiboot |
 | **[Cinder](https://github.com/http-pruthvi/Cinder)** | Small game engine with a 2D renderer, physics, Lua scripting, sound and a 2D/3D editor. | Rust, rapier2d, Lua |
 | **[SAT-SA](https://github.com/http-pruthvi/SAT-SA)** | Offline, air-gapped analytics tool that helps examiners assess SOC effectiveness, with a human making the final call. | Offline analytics, Human-in-the-loop |
 | **[FaceTrace](https://github.com/http-pruthvi/FaceTrace)** | Evidence provenance and tamper-detection pipeline for facial discovery and OSINT. | Python, Blockchain |
